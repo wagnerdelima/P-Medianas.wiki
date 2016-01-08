@@ -41,4 +41,9 @@ Este trabalho tem como objetivo investigar diferentes formas de resolver o probl
 Pretende-se implementar as duas estratégias e gerar diferentes instâncias do problema a fim de verificar o desempenho de ambos as solução em diversos contextos. O estudo segue uma hipótese em que o método Branch-and-Bound terá um desempenho melhor que o método paralelo para instâncias pequenas e o desempenho do método paralelo irá superar o Branch-and-Bound para instâncias grandes. O motivo desta hipótese é a quantidade instruções utilizadas para migrar as variáveis para a GPU e a retorná-las para o host.  
     
 Além desta duas abordagens, também será implementado um método serial que testará todas as soluções possíveis. Este método servirá como base de comparação entre os outros dois.
+
+##Considerações Finais
+
+Este trabalho teve como objetivo avaliar diferentes abordagens para a solução do problemas das p-medianas. Entre os três métodos adotados, o que usava o Cplex obteve o melhor desempenho. O método paralelo usando a plataforma CUDA teve um desempenho mediano, pois este tratava de todas a soluções possíveis para as instâncias do problema, o que não acontecia com a implementação usando o Cplex.
     
+Como trabalhos futuros pretende-se implementar e avaliar métodos alternativos para a solução do problema das p-medianas. Tais métodos também poderão ser implementados de forma paralela com a plataforma CUDA ou ainda feitos para rodar sobre clusters. Entretanto, serão considerandos métodos que não explorem todas as soluções possíveis, como é o caso do próprio Branch-and-Bound ou de meta-heurísticas.
