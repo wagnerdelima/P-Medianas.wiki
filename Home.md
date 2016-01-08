@@ -6,8 +6,4 @@
 
     O principal objetivo em um possível problema de localização é estabelecer locais onde serão sediadas facilidades viáveis para assistir um conjunto de população da melhor maneira possível. Talvez o problema da $p$-mediana seja o mais clássico no que refere-se à localização, além disso, é também conhecido e utilizado por empresas e órgãos governamentais para a localização de pontos estratégicos para a construção de escolas, hospitais, depósitos e etc, o que minimizaria do custo de acesso a tais facilidades.
     
-    Este trabalho irá implementar o problema das $p$-medianas de forma paralela usando a plataforma CUDA. O objetivo é investigar se esse método paralelo terá um desempenho melhor ou pior do que uma implementação do método Branch-and-Bound (Cplex) para o mesmo problema.
     
-    Com a introdução de \emph{CUDA}, a \emph{NVIDIA} endereçou que \textit{GPUs} podiam ser usadas para propósitos mais gerais em diversos campos \cite{GPU2015}. Atualmente a maioria dos códigos de simulações computacionais são escritas para placas \textit{GPUs}, utilizando-se de \textit{CUDA}, uma plataforma de computação massivamente paralela baseada em C/C++, incluindo algumas extensões que executam funções em placas gráficas da \textit{NVIDIA}.
-   
-    Este trabalho está organizado da seguinte maneira: a Seção \ref{sec:secao_prob_p_mediana} discute o problema da $p$-mediana, assim como também descreve sua formulação matemática; a Seção \ref{sec:metodologia} apresenta alguns dos possíveis métodos para a solução do problema das $p$-medianas; a Seção \ref{sec:proposta} descreve a proposta deste trabalho; a Seção \ref{sec:exp_comp} mostra os resultados dos experimentos; a Seção \ref{sec:conclusão} apresenta as considerações finais do trabalho.
