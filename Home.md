@@ -17,13 +17,7 @@ Este trabalho está organizado da seguinte maneira: a Seção \ref{sec:secao_pro
 Os Problemas de Localização de Facilidades (ou problem of locating p facilities em inglês) têm como objetivo decidir, da forma mais otimizada possível e de acordo com critérios preestabelecidos, onde serão sediadas certas facilidades. Entende-se como facilidade, qualquer local que sirva como centro de distribuição, atendimento, coleta e etc.
 
 As aplicações deste tipo de problema são geralmente usadas pelo poder público ou pela iniciativa privada e possuem objetivos diversos como por exemplo reduzir custo operacional ou melhorar a qualidade de atendimento aos clientes, empresas ou a população. Alguns exemplos de aplicações são: definir onde serão implantados centros de distribuição de mercadorias; estruturas públicas como escolas, hospitais, represas e etc; instalação de fábricas levando em consideração fonte de matéria-prima e mercado consumidor; instalação de antenas de telecomunicação (ver Figura~\ref{fig:mapa}) considerando a cobertura do serviço entre outras.
-    
-    \begin{figure}[htb]
-        \centering
-        \includegraphics[width=0.9\textwidth]{figs/mapa.png}
-        \caption{Representação visual do problema das $p$-medianas.}
-        \label{fig:mapa}
-    \end{figure}
+    ![Representação visual do problema das $p$-medianas.](https://github.com/waglds/P-Medianas/blob/master/figs/mapa.png)
 
 Esta classe de problemas está dividida em 2 subproblemas: o problema dos centros e o problema das medianas. No problema dos centros, o objetivo é minimizar a distância até o ponto mais crítico, ou seja, minimizar a maior distância a ser percorrida. No problema das medianas, o objetivo é minimizar a soma de todas as distâncias de cada ponto de demanda à facilidade mais próxima. Este problema consiste em determinar pontos de localização cujas demandas precisam se deslocar aos pontos de localização de facilidades para utilizarem seus serviços \citep{Rosario2002}. 
     
