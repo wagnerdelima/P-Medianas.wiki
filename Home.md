@@ -1,1 +1,1 @@
-Comparação de Abordagens Serial e Paralela em GPU, e Branch-and Bound Aplicado ao Problema das $p$-medianas
+#Comparação de Abordagens Serial e Paralela em GPU, e Branch-and Bound Aplicado ao Problema das p-medianas
