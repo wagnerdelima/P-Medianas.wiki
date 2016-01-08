@@ -32,13 +32,13 @@ Computação paralela é um paradigma onde várias instruções são executadas 
         
 Algoritmos paralelos podem rodar sobre diferentes arquiteturas, como CPU multinúcleo, clusters, sistemas em grid, GPU entre outros. Este trabalho tomará como base a computação em GPU. Graphics processing units (GPU) é um tipo de microprocessador especializado em processamento gráfico. Entretanto, atualmente as GPUs estão sendo largamente usadas para acelerar aplicações científicas, aplicações em engenharia e em outros tipos de aplicações que necessitem de grande quantidade de processamento e onde a paralelização seja viável.
         
-        Compute Unified Device Architecture (ou CUDA) é uma plataforma de computação paralela que tira proveito de GPUs para resolver problemas computacionais mais rapidamente. A plataforma CUDA é compatível com GPUs da NVidia e as aplicações nela executadas podem ser escritas nas linguagens: C, C++ e FORTRAN.
+Compute Unified Device Architecture (ou CUDA) é uma plataforma de computação paralela que tira proveito de GPUs para resolver problemas computacionais mais rapidamente. A plataforma CUDA é compatível com GPUs da NVidia e as aplicações nela executadas podem ser escritas nas linguagens: C, C++ e FORTRAN.
 
 ##Proposta
 
 Este trabalho tem como objetivo investigar diferentes formas de resolver o problema das $p$-medianas e com isso, verificar qual das técnicas terá o melhor desempenho. Para isso, duas abordagens serão adotadas, a primeira é através do método Branch-and-Bound. A segunda abordagem diz respeito a programação paralela. 
     
-    Pretende-se implementar as duas estratégias e gerar diferentes instâncias do problema a fim de verificar o desempenho de ambos as solução em diversos contextos. O estudo segue uma hipótese em que o método Branch-and-Bound terá um desempenho melhor que o método paralelo para instâncias pequenas e o desempenho do método paralelo irá superar o Branch-and-Bound para instâncias grandes. O motivo desta hipótese é a quantidade instruções utilizadas para migrar as variáveis para a GPU e a retorná-las para o host.  
+Pretende-se implementar as duas estratégias e gerar diferentes instâncias do problema a fim de verificar o desempenho de ambos as solução em diversos contextos. O estudo segue uma hipótese em que o método Branch-and-Bound terá um desempenho melhor que o método paralelo para instâncias pequenas e o desempenho do método paralelo irá superar o Branch-and-Bound para instâncias grandes. O motivo desta hipótese é a quantidade instruções utilizadas para migrar as variáveis para a GPU e a retorná-las para o host.  
     
-    Além desta duas abordagens, também será implementado um método serial que testará todas as soluções possíveis. Este método servirá como base de comparação entre os outros dois.
+Além desta duas abordagens, também será implementado um método serial que testará todas as soluções possíveis. Este método servirá como base de comparação entre os outros dois.
     
